@@ -12,18 +12,18 @@ Ciencias-Naturales-y-Tecnolog-a/
 │   ├── Codificacion-de-Numeros-Complejos-CNYT/
 │   ├── Fractales-y-Numeros-Complejos-CNYT/
 │   ├── Matriz-de-Dinamica-de-Sistemas-CNYT/
-│   ├── Laboratorio-Deutsch-Jozsa-CNYT/
-│   ├── Laboratorio-Algoritmo-de-Grover-CNYT/
-│   ├── Laboratorio-Short-Algorithm-CNYT/
+│   ├── Algoritmo-Deutsch-Jozsa-CNYT/
+│   ├── Algoritmo-de-Grover-CNYT/
+│   ├── Algoritmo-de-Shor-CNYT/
 │   └── Analisis-de-muestras-de-sonido-CNYT/
 ├── Talleres/
-│   └── Taller-Numeros-Complejos-CNYT/
+│   └── Practica-de-Codificacion-de-Complejos-CNYT/
 ├── Quices/
-│   └── Quiz-Sistemas-Estados-y-Dinamicas-CNYT/
+│   └── Vectores-de-Estados-del-Sistema-CNYT/
 ├── Parciales/
-│   └── Parcial-Algoritmo-de-Grover-CNYT/
+│   └── Circuito-de-Logica-Proposicional-CNYT/
 ├── Bonos/
-│   └── Bono-Algoritmo-de-Grover-CNYT/
+│   └── Grover-Problema-de-las-N-Reinas-CNYT/
 └── Recursos/
     ├── Grover-Aplicado-a-SAT-CNYT/
     ├── Ejemplo-de-Referencia-para-Examen-CNYT/

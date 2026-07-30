@@ -10,37 +10,9 @@
 	path = Laboratorios/Matriz-de-Dinamica-de-Sistemas-CNYT
 	url = https://github.com/JuanGuayazanC/Matriz-de-Dinamica-de-Sistemas-CNYT.git
 	branch = main
-[submodule "Laboratorios/Laboratorio-Deutsch-Jozsa-CNYT"]
-	path = Laboratorios/Laboratorio-Deutsch-Jozsa-CNYT
-	url = https://github.com/JuanGuayazanC/Laboratorio-Deutsch-Jozsa-CNYT.git
-	branch = main
-[submodule "Laboratorios/Laboratorio-Algoritmo-de-Grover-CNYT"]
-	path = Laboratorios/Laboratorio-Algoritmo-de-Grover-CNYT
-	url = https://github.com/JuanGuayazanC/Laboratorio-Algoritmo-de-Grover-CNYT.git
-	branch = main
-[submodule "Laboratorios/Laboratorio-Short-Algorithm-CNYT"]
-	path = Laboratorios/Laboratorio-Short-Algorithm-CNYT
-	url = https://github.com/JuanGuayazanC/Laboratorio-Short-Algorithm-CNYT.git
-	branch = main
 [submodule "Laboratorios/Analisis-de-muestras-de-sonido-CNYT"]
 	path = Laboratorios/Analisis-de-muestras-de-sonido-CNYT
 	url = https://github.com/JuanGuayazanC/Analisis-de-muestras-de-sonido-CNYT.git
-	branch = main
-[submodule "Talleres/Taller-Numeros-Complejos-CNYT"]
-	path = Talleres/Taller-Numeros-Complejos-CNYT
-	url = https://github.com/JuanGuayazanC/Taller-Numeros-Complejos-CNYT.git
-	branch = main
-[submodule "Quices/Quiz-Sistemas-Estados-y-Dinamicas-CNYT"]
-	path = Quices/Quiz-Sistemas-Estados-y-Dinamicas-CNYT
-	url = https://github.com/JuanGuayazanC/Quiz-Sistemas-Estados-y-Dinamicas-CNYT.git
-	branch = main
-[submodule "Parciales/Parcial-Algoritmo-de-Grover-CNYT"]
-	path = Parciales/Parcial-Algoritmo-de-Grover-CNYT
-	url = https://github.com/JuanGuayazanC/Parcial-Algoritmo-de-Grover-CNYT.git
-	branch = main
-[submodule "Bonos/Bono-Algoritmo-de-Grover-CNYT"]
-	path = Bonos/Bono-Algoritmo-de-Grover-CNYT
-	url = https://github.com/JuanGuayazanC/Bono-Algoritmo-de-Grover-CNYT.git
 	branch = main
 [submodule "Recursos/Grover-Aplicado-a-SAT-CNYT"]
 	path = Recursos/Grover-Aplicado-a-SAT-CNYT
@@ -53,4 +25,32 @@
 [submodule "Recursos/RSA-CNYT"]
 	path = Recursos/RSA-CNYT
 	url = https://github.com/JuanGuayazanC/RSA-CNYT.git
+	branch = main
+[submodule "Laboratorios/Algoritmo-Deutsch-Jozsa-CNYT"]
+	path = Laboratorios/Algoritmo-Deutsch-Jozsa-CNYT
+	url = https://github.com/JuanGuayazanC/Algoritmo-Deutsch-Jozsa-CNYT.git
+	branch = main
+[submodule "Laboratorios/Algoritmo-de-Grover-CNYT"]
+	path = Laboratorios/Algoritmo-de-Grover-CNYT
+	url = https://github.com/JuanGuayazanC/Algoritmo-de-Grover-CNYT.git
+	branch = main
+[submodule "Laboratorios/Algoritmo-de-Shor-CNYT"]
+	path = Laboratorios/Algoritmo-de-Shor-CNYT
+	url = https://github.com/JuanGuayazanC/Algoritmo-de-Shor-CNYT.git
+	branch = main
+[submodule "Talleres/Practica-de-Codificacion-de-Complejos-CNYT"]
+	path = Talleres/Practica-de-Codificacion-de-Complejos-CNYT
+	url = https://github.com/JuanGuayazanC/Practica-de-Codificacion-de-Complejos-CNYT.git
+	branch = main
+[submodule "Quices/Vectores-de-Estados-del-Sistema-CNYT"]
+	path = Quices/Vectores-de-Estados-del-Sistema-CNYT
+	url = https://github.com/JuanGuayazanC/Vectores-de-Estados-del-Sistema-CNYT.git
+	branch = main
+[submodule "Parciales/Circuito-de-Logica-Proposicional-CNYT"]
+	path = Parciales/Circuito-de-Logica-Proposicional-CNYT
+	url = https://github.com/JuanGuayazanC/Circuito-de-Logica-Proposicional-CNYT.git
+	branch = main
+[submodule "Bonos/Grover-Problema-de-las-N-Reinas-CNYT"]
+	path = Bonos/Grover-Problema-de-las-N-Reinas-CNYT
+	url = https://github.com/JuanGuayazanC/Grover-Problema-de-las-N-Reinas-CNYT.git
 	branch = main
