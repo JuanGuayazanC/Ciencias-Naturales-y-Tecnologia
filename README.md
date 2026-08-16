@@ -7,7 +7,7 @@ Cada submódulo es un repositorio independiente con su propio historial de commi
 ## Estructura del proyecto
 
 ```
-Ciencias-Naturales-y-Tecnolog-a/
+Ciencias-Naturales-y-Tecnologia/
 ├── Laboratorios/
 │   ├── Codificacion-de-Numeros-Complejos-CNYT/
 │   ├── Fractales-y-Numeros-Complejos-CNYT/
@@ -59,7 +59,7 @@ El curso recorre los fundamentos matemáticos y físicos de la computación cuá
 ## Cómo clonar
 
 ```bash
-git clone --recurse-submodules https://github.com/JuanGuayazanC/Ciencias-Naturales-y-Tecnolog-a.git
+git clone --recurse-submodules https://github.com/JuanGuayazanC/Ciencias-Naturales-y-Tecnologia.git
 ```
 
 Si ya clonaste el repositorio sin submódulos:
