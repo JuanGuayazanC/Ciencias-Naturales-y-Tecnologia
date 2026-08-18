@@ -56,6 +56,10 @@ El curso recorre los fundamentos matemáticos y físicos de la computación cuá
 - numpy, matplotlib
 - Qiskit (simulación de circuitos cuánticos)
 
+## Profesor
+
+Sergio Alfonso Tello Lee.
+
 ## Cómo usar este repositorio
 
 Este repositorio no contiene código directamente: es una colección de repositorios independientes, uno por actividad, organizados por carpetas (`Laboratorios/`, `Talleres/`, `Quices/`, `Parciales/`, `Bonos/`, `Recursos/`). Cada carpeta es un submódulo de git que apunta al repositorio real de esa actividad.
