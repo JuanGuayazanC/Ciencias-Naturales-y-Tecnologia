@@ -1,6 +1,8 @@
 # Ciencias Naturales y Tecnología (CNYT)
 
-Repositorio general del curso. Para saber cómo aprovecharlo, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
+Repositorio general del curso Ciencias Naturales y Tecnología, que agrupa —mediante submódulos de git— todas las actividades del curso: laboratorios, talleres, quices, un parcial, un bono y recursos de repaso.
+
+Cada submódulo es un repositorio independiente con su propio historial de commits y README. Para saber cómo aprovechar este repositorio, ver [Cómo usar este repositorio](#cómo-usar-este-repositorio).
 
 ## Estructura del proyecto
 
