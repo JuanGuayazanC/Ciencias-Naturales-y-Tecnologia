@@ -22,7 +22,7 @@ Ciencias-Naturales-y-Tecnologia/
 │   ├── Algoritmo-de-Shor-CNYT/
 │   └── Analisis-de-muestras-de-sonido-CNYT/
 ├── Talleres/
-│   └── Practica-de-Codificacion-de-Complejos-CNYT/
+│   └── Complejos-como-Listas-CNYT/
 ├── Quices/
 │   └── Vectores-de-Estados-del-Sistema-CNYT/
 ├── Parciales/

@@ -38,9 +38,9 @@
 	path = Laboratorios/Algoritmo-de-Shor-CNYT
 	url = https://github.com/JuanGuayazanC/Algoritmo-de-Shor-CNYT.git
 	branch = main
-[submodule "Talleres/Practica-de-Codificacion-de-Complejos-CNYT"]
-	path = Talleres/Practica-de-Codificacion-de-Complejos-CNYT
-	url = https://github.com/JuanGuayazanC/Practica-de-Codificacion-de-Complejos-CNYT.git
+[submodule "Talleres/Complejos-como-Listas-CNYT"]
+	path = Talleres/Complejos-como-Listas-CNYT
+	url = https://github.com/JuanGuayazanC/Complejos-como-Listas-CNYT.git
 	branch = main
 [submodule "Quices/Vectores-de-Estados-del-Sistema-CNYT"]
 	path = Quices/Vectores-de-Estados-del-Sistema-CNYT
