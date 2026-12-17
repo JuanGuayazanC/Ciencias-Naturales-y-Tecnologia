@@ -16,6 +16,7 @@ Ciencias-Naturales-y-Tecnologia/
 ├── Laboratorios/
 │   ├── Codificacion-de-Numeros-Complejos-CNYT/
 │   ├── Fractales-y-Numeros-Complejos-CNYT/
+│   ├── Actividades-Fractales-y-DFT-CNYT/
 │   ├── Matriz-de-Dinamica-de-Sistemas-CNYT/
 │   ├── Algoritmo-Deutsch-Jozsa-CNYT/
 │   ├── Algoritmo-de-Grover-CNYT/
