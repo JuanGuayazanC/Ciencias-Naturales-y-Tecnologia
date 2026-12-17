@@ -30,6 +30,7 @@ Ciencias-Naturales-y-Tecnologia/
 │   └── Grover-Problema-de-las-N-Reinas-CNYT/
 └── Recursos/
     ├── Grover-Aplicado-a-SAT-CNYT/
+    ├── Guia-Rapida-de-Circuitos-Cuanticos-CNYT/
     ├── Ejemplo-de-Referencia-para-Examen-CNYT/
     └── RSA-CNYT/
 ```

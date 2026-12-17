@@ -54,3 +54,6 @@
 	path = Bonos/Grover-Problema-de-las-N-Reinas-CNYT
 	url = https://github.com/JuanGuayazanC/Grover-Problema-de-las-N-Reinas-CNYT.git
 	branch = main
+[submodule "Recursos/Guia-Rapida-de-Circuitos-Cuanticos-CNYT"]
+	path = Recursos/Guia-Rapida-de-Circuitos-Cuanticos-CNYT
+	url = https://github.com/JuanGuayazanC/Guia-Rapida-de-Circuitos-Cuanticos-CNYT.git
