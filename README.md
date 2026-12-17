@@ -16,14 +16,12 @@ Ciencias-Naturales-y-Tecnologia/
 ├── Laboratorios/
 │   ├── Codificacion-de-Numeros-Complejos-CNYT/
 │   ├── Fractales-y-Numeros-Complejos-CNYT/
-│   ├── Actividades-Fractales-y-DFT-CNYT/
+│   ├── Fractales-y-Transformada-de-Fourier-CNYT/
 │   ├── Matriz-de-Dinamica-de-Sistemas-CNYT/
 │   ├── Algoritmo-Deutsch-Jozsa-CNYT/
 │   ├── Algoritmo-de-Grover-CNYT/
 │   ├── Algoritmo-de-Shor-CNYT/
 │   └── Analisis-de-muestras-de-sonido-CNYT/
-├── Talleres/
-│   └── Complejos-como-Listas-CNYT/
 ├── Quices/
 │   └── Vectores-de-Estados-del-Sistema-CNYT/
 ├── Parciales/

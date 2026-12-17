@@ -38,9 +38,9 @@
 	path = Laboratorios/Algoritmo-de-Shor-CNYT
 	url = https://github.com/JuanGuayazanC/Algoritmo-de-Shor-CNYT.git
 	branch = main
-[submodule "Talleres/Complejos-como-Listas-CNYT"]
-	path = Talleres/Complejos-como-Listas-CNYT
-	url = https://github.com/JuanGuayazanC/Complejos-como-Listas-CNYT.git
+[submodule "Laboratorios/Fractales-y-Transformada-de-Fourier-CNYT"]
+	path = Laboratorios/Fractales-y-Transformada-de-Fourier-CNYT
+	url = https://github.com/JuanGuayazanC/Fractales-y-Transformada-de-Fourier-CNYT.git
 	branch = main
 [submodule "Quices/Vectores-de-Estados-del-Sistema-CNYT"]
 	path = Quices/Vectores-de-Estados-del-Sistema-CNYT
@@ -54,6 +54,3 @@
 	path = Bonos/Grover-Problema-de-las-N-Reinas-CNYT
 	url = https://github.com/JuanGuayazanC/Grover-Problema-de-las-N-Reinas-CNYT.git
 	branch = main
-[submodule "Laboratorios/Actividades-Fractales-y-DFT-CNYT"]
-	path = Laboratorios/Actividades-Fractales-y-DFT-CNYT
-	url = https://github.com/JuanGuayazanC/Actividades-Fractales-y-DFT-CNYT.git
