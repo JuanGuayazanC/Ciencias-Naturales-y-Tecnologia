@@ -13,6 +13,13 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 **Profesor:** SERGIO ALFONSO TELLO LEE  
 **Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
+## Información académica
+
+**Unidad académica:** Decanatura de Ingeniería de Sistemas (ISIS)  
+**Centro de estudios:** Fundamentos de Computación  
+**Programa:** Ingeniería de Sistemas  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+
 ## Estructura del proyecto
 
 ```
